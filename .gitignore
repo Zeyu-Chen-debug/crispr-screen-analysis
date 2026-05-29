@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# MAGeCK auto-generated report files (large/noisy)
+*.Rnw
+*.report.Rmd
+
+# Large intermediate files
+*.normed_readcount
+
+# Logs (keep for reproducibility reference but optional)
+# *.log

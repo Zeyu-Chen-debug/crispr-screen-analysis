@@ -1,0 +1,74 @@
+INFO  @ Wed, 27 May 2026 16:16:38: Parameters: /Users/timothychen/mamba/envs/crispr-screen/bin/mageck test -k data/sim_counts.txt -t T14_rep1,T14_rep2 -c T0_rep1,T0_rep2 -n results/mageck_test --gene-lfc-method median --remove-zero both --remove-zero-threshold 1 --norm-method median --gene-test-fdr-threshold 0.25 
+INFO  @ Wed, 27 May 2026 16:16:38: Welcome to MAGeCK v0.5.9.5. Command: test 
+INFO  @ Wed, 27 May 2026 16:16:38: Loading count table from data/sim_counts.txt  
+INFO  @ Wed, 27 May 2026 16:16:38: Processing 1 lines.. 
+INFO  @ Wed, 27 May 2026 16:16:38: Loaded 6050 records. 
+INFO  @ Wed, 27 May 2026 16:16:38: Loading Rnw template file: /Users/timothychen/mamba/envs/crispr-screen/lib/python3.11/site-packages/mageck/test_report.Rmd. 
+INFO  @ Wed, 27 May 2026 16:16:38: Loading R template file: /Users/timothychen/mamba/envs/crispr-screen/lib/python3.11/site-packages/mageck/plot_template.RTemplate. 
+INFO  @ Wed, 27 May 2026 16:16:38: Loading R template file: /Users/timothychen/mamba/envs/crispr-screen/lib/python3.11/site-packages/mageck/plot_template_indvgene.RTemplate. 
+INFO  @ Wed, 27 May 2026 16:16:38: Loading Rnw template file: /Users/timothychen/mamba/envs/crispr-screen/lib/python3.11/site-packages/mageck/plot_template.Rnw. 
+INFO  @ Wed, 27 May 2026 16:16:38: Treatment samples:T14_rep1,T14_rep2 
+INFO  @ Wed, 27 May 2026 16:16:38: Treatment sample index:2,3 
+INFO  @ Wed, 27 May 2026 16:16:38: Control samples:T0_rep1,T0_rep2 
+INFO  @ Wed, 27 May 2026 16:16:38: Control sample index:0,1 
+INFO  @ Wed, 27 May 2026 16:16:38: Final size factor: 0.9600453678623649 0.9498750520972712 1.036685239377003 1.0418021215144047 
+INFO  @ Wed, 27 May 2026 16:16:38: Detecting outliers from variance estimation.. Avg read count:[466.22754028588025], Var: [34072.38427194089] 
+INFO  @ Wed, 27 May 2026 16:16:38: Before RRA, 0 sgRNAs are removed with zero counts in both group(s). 
+INFO  @ Wed, 27 May 2026 16:16:38: Use qnorm to reversely calculate sgRNA scores ... 
+INFO  @ Wed, 27 May 2026 16:16:38: Running command: RRA -i results/mageck_test.plow.txt -o results/mageck_test.gene.low.txt -p 0.21289256198347106 --skip-gene NA --skip-gene na  
+INFO  @ Wed, 27 May 2026 16:16:39: Command message: 
+INFO  @ Wed, 27 May 2026 16:16:39:   Welcome to RRA v 0.5.9. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Skipping gene NA for permutation ... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Skipping gene na for permutation ... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Reading input file... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Summary: 6050 sgRNAs, 1001 genes, 1 lists; skipped sgRNAs:0 
+INFO  @ Wed, 27 May 2026 16:16:39:   Computing lo-values for each group... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Computing false discovery rate... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Permuting genes with 6 sgRNAs... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Permuting genes with 50 sgRNAs... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Number of genes under FDR adjustment: 1001 
+INFO  @ Wed, 27 May 2026 16:16:39:   Saving to output file... 
+INFO  @ Wed, 27 May 2026 16:16:39:   RRA completed. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Groups deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Lists deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:    
+INFO  @ Wed, 27 May 2026 16:16:39: End command message. 
+INFO  @ Wed, 27 May 2026 16:16:39: Running command: RRA -i results/mageck_test.phigh.txt -o results/mageck_test.gene.high.txt -p 0.17917355371900826 --skip-gene NA --skip-gene na  
+INFO  @ Wed, 27 May 2026 16:16:39: Command message: 
+INFO  @ Wed, 27 May 2026 16:16:39:   Welcome to RRA v 0.5.9. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Skipping gene NA for permutation ... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Skipping gene na for permutation ... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Reading input file... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Summary: 6050 sgRNAs, 1001 genes, 1 lists; skipped sgRNAs:0 
+INFO  @ Wed, 27 May 2026 16:16:39:   Computing lo-values for each group... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Computing false discovery rate... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Permuting genes with 6 sgRNAs... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Permuting genes with 50 sgRNAs... 
+INFO  @ Wed, 27 May 2026 16:16:39:   Number of genes under FDR adjustment: 1001 
+INFO  @ Wed, 27 May 2026 16:16:39:   Saving to output file... 
+INFO  @ Wed, 27 May 2026 16:16:39:   RRA completed. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Groups deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Lists deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:    
+INFO  @ Wed, 27 May 2026 16:16:39: End command message. 
+INFO  @ Wed, 27 May 2026 16:16:39: Loading top 10 genes from results/mageck_test.gene.low.txt: GENE0561,GENE0479,GENE0876,GENE0799,GENE0891,GENE0571,GENE0157,GENE0879,GENE0431,GENE0095 
+INFO  @ Wed, 27 May 2026 16:16:39: Loading top 10 genes from results/mageck_test.gene.high.txt: GENE0945,GENE0422,GENE0369,GENE0508,GENE0042,GENE0485,GENE0390,GENE0998,GENE0558,GENE0547 
+INFO  @ Wed, 27 May 2026 16:16:39: Running command: rm results/mageck_test.plow.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.phigh.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.gene.low.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.gene.high.txt 
+put file... 
+INFO  @ Wed, 27 May 2026 16:16:39:   RRA completed. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Groups deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:   Lists deletion complete. 
+INFO  @ Wed, 27 May 2026 16:16:39:    
+INFO  @ Wed, 27 May 2026 16:16:39: End command message. 
+DEBUG @ Wed, 27 May 2026 16:16:39: Sorting the merged items by negative selection... 
+INFO  @ Wed, 27 May 2026 16:16:39: Loading top 10 genes from results/mageck_test.gene.low.txt: GENE0561,GENE0479,GENE0876,GENE0799,GENE0891,GENE0571,GENE0157,GENE0879,GENE0431,GENE0095 
+DEBUG @ Wed, 27 May 2026 16:16:39: Column index:3 
+INFO  @ Wed, 27 May 2026 16:16:39: Loading top 10 genes from results/mageck_test.gene.high.txt: GENE0945,GENE0422,GENE0369,GENE0508,GENE0042,GENE0485,GENE0390,GENE0998,GENE0558,GENE0547 
+DEBUG @ Wed, 27 May 2026 16:16:39: Column index:9 
+INFO  @ Wed, 27 May 2026 16:16:39: Running command: rm results/mageck_test.plow.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.phigh.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.gene.low.txt 
+INFO  @ Wed, 27 May 2026 16:16:40: Running command: rm results/mageck_test.gene.high.txt 
